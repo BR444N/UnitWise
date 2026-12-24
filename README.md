@@ -7,9 +7,6 @@
   <a href="https://developer.android.com/compose">
     <img src="https://img.shields.io/badge/Jetpack%20Compose-102214.svg?style=for-the-badge&logo=jetpack-compose&logoColor=white" alt="JETPACK COMPOSE"/>
   </a>
-  <a href="https://developer.android.com/studio">
-    <img src="https://img.shields.io/badge/Android%20Studio-102214.svg?style=for-the-badge&logo=android-studio&logoColor=white" alt="ANDROID STUDIO" />
-  </a>
   <a href="https://play.google.com/store/apps/details?id=com.br444n.unitwise">
     <img src="https://img.shields.io/badge/Google%20Play-102214.svg?style=for-the-badge&logo=google-play&logoColor=white" alt="GOOGLE PLAY" />
   </a>
@@ -18,9 +15,6 @@
 <p align="center">
   <a href="https://www.figma.com/design/f4MiIjPaYwh5UOZeIPF82c/UnitWise?node-id=2-11&t=Is5ZVGDDyFk6Bzhz-1">
     <img alt="Figma" src="https://img.shields.io/badge/Figma-102214.svg?style=for-the-badge&logo=figma&logoColor=white"/>
-  </a>
-  <a href="https://github.com/BR444N/UnitWise">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-102214.svg?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
@@ -220,7 +214,7 @@ This structure helps keep business rules independent of Compose UI. ViewModels c
 Current stage:
 
 * ✅ MVP completed
-* ✅ Closed testing on Google Play
+* ✅ Published in production on Google Play
 * 🔄 Continuous improvements and UX refinements
 
 ---
@@ -265,6 +259,6 @@ This project is currently maintained as a personal production app.
 # Author
 **[BR444N](https://github.com/BR444N)**
 
-Developed as a native Android project focused on learning, product design, and real-world usability.
+Developed as a native Android project focused on production quality, product design, and real-world usability.
 
 📧 **Contact:** [josebrandonmartinezrios@duck.com](mailto:josebrandonmartinezrios@duck.com)
